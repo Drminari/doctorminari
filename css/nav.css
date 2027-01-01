@@ -10,13 +10,17 @@
 .pill .go{background:var(--ink);color:var(--bg)}
 
 /* D-DAY 카운터 */
-.dday{position:absolute;right:18px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px;font-family:Inter,sans-serif;white-space:nowrap}
+.side{position:absolute;right:18px;top:0;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.visit{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:1px 12px;font-size:.72rem;white-space:nowrap}
+.dday{display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px;font-family:Inter,sans-serif;white-space:nowrap}
 .dday small{font-size:.62rem;opacity:.7;letter-spacing:.08em}
 .dday b{font-size:.95rem;font-weight:800}
 
 @media(max-width:760px){
   .nav{gap:6px}
   .pill{flex:1;min-width:0}
-  .dday{position:static;transform:none;padding:6px 11px;flex:none}
+  .side{position:static;flex:none}
+  .visit{padding:0 7px;font-size:.64rem}
+  .dday{padding:6px 11px;flex:none}
   .dday small{display:none}
 }
