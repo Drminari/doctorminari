@@ -9,7 +9,6 @@ let currentCategory = "all";
 function pickCategory(k) {
   currentCategory = k;
   renderColumns();
-  $("#columns").scrollIntoView();
 }
 
 // 카드 목록 그리기
@@ -65,7 +64,7 @@ function initColumns() {
   ).join("");
   $("#intro").onclick = e => {
     const b = e.target.closest(".ic");
-    if (b) pickCategory(b.dataset.k);
+    if (b) location.href = `${b.dataset.k}.html`;
   };
 
   // 검색
@@ -75,7 +74,8 @@ function initColumns() {
   $("#list").onclick = e => {
     const b = e.target.closest(".card");
     if (!b) return;
-    openPost(POSTS.find(x => x.id == b.dataset.id));
+    const p = POSTS.find(x => x.id == b.dataset.id);
+    location.href = `${p.category}.html#${POSTS.filter(x => x.category === p.category).indexOf(p)}`;
   };
 
   renderColumns();

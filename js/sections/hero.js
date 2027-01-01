@@ -8,13 +8,13 @@ function initHero() {
   ).join("");
 
   const shopTile =
-    `<a class="tile" href="#shop" style="text-decoration:none" aria-label="천인샵으로 이동"><div class="ico" style="background:linear-gradient(145deg,#3C74D0,#0B2A5B)">${ICONS.shop}</div><span>천인샵</span></a>`;
+    `<a class="tile" href="shop.html" style="text-decoration:none" aria-label="천인샵으로 이동"><div class="ico" style="background:linear-gradient(145deg,#3C74D0,#0B2A5B)">${ICONS.shop}</div><span>천인샵</span></a>`;
 
   $("#tiles").innerHTML = categoryTiles + shopTile;
 
   // 카테고리 타일을 누르면 칼럼 섹션으로 이동 + 해당 카테고리 필터
   $("#tiles").onclick = e => {
     const b = e.target.closest("button.tile");
-    if (b) pickCategory(b.dataset.k);
+    if (b) location.href = `${b.dataset.k}.html`;
   };
 }

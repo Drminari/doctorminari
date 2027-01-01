@@ -9,3 +9,4 @@ initHero();
 initShop();
 initContact();
 initFooter();
+initVisit();

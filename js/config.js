@@ -12,6 +12,9 @@ const SITE = {
     total: 9999                // 기준일 당일의 D- 숫자
   },
 
+  // 방문자 카운터 저장 이름 (abacus.jasoncameron.dev 무료 서비스). 바꾸면 0부터 다시 셉니다.
+  counterName: "drminari-doctorminari",
+
   // true: 칼럼을 최신 날짜순으로 자동 정렬 / false: 데이터 파일에 적은 순서 그대로
   sortPostsByDate: false
 };

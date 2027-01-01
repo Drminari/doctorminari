@@ -6,7 +6,7 @@
      min     : 읽는 시간(분)
      summary : 카드에 보이는 요약 (3줄까지 표시)
      body    : 본문 문단 목록 (한 줄 = 한 문단, HTML 사용 가능)
-     그림    : 이미지 파일은 js/data/images/ 폴더에 넣고, body 안에서 <img src='js/data/images/파일명'> 으로 링크
+     그림    : 이미지 파일은 assets/images/columns/minari/ 폴더에 넣고, body 안에서 <img src='assets/images/columns/minari/파일명'> 으로 링크
      ed("…") : 나중에 채울 "편집포인트" 표시
    ========================================================== */
 registerPosts("minari", [
@@ -36,7 +36,7 @@ registerPosts("minari", [
       "<p>그러다 보면 이런 말이 나올지도 모르지.</p>",
       "<p class='lead'>“세상에, 나만 몰랐던 게 아니었네.”</p>",
       "<p>바로 그 말을 듣고 싶었어.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='js/data/images/doctor_minari_intro.png' target='_blank' rel='noopener' style='display:block'><img src='js/data/images/doctor_minari_intro.webp' data-f='js/data/images/doctor_minari_intro.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1229' alt='닥터미나리 에세이 1화 디자인 시안: 나 빼고 모두 다 아는 세계' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>그림 1. 닥터미나리 에세이 1화 디자인 시안</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='assets/images/columns/minari/doctor_minari_intro.png' target='_blank' rel='noopener' style='display:block'><img src='assets/images/columns/minari/doctor_minari_intro.webp' data-f='assets/images/columns/minari/doctor_minari_intro.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1229' alt='닥터미나리 에세이 1화 디자인 시안: 나 빼고 모두 다 아는 세계' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>그림 1. 닥터미나리 에세이 1화 디자인 시안</figcaption></figure>",
       "<h2>그런데 왜 이름이 닥터미나리냐고?</h2>",
       "<p>이런 이야기를 하려면 이름이 필요하잖아. 빙다리도 아니고 묵도리도 아니고, 날라리나 나이롱도 아닌 이름 말이야.</p>",
       "<p>그래서 결국 골랐어.</p>",
@@ -70,7 +70,7 @@ registerPosts("minari", [
     summary: "‘기타가공품’이라는 이름은 규제의 우회로가 될 수 있을까? 제품 유형은 신고명이 아니라 제조 목적·배합·공정·기능·사용처로 판단해야 한다는 관점에서 일반가공식품과 혼합제제의 법적 경계를 정리한다.",
     body: [
       "<p class='lead'>기타가공품이라는 이름은 규제의 우회로가 될 수 있을까? 제품의 정체성은 신고서에 적힌 이름이 아니라 목적·배합·공정·기능·사용처가 말해준다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='js/data/images/additive_blend_fig1_hero.jpg' width='1278' height='1231' alt='일반가공식품과 식품첨가물 혼합제제 사이에서 제품의 실질을 저울과 체크리스트로 점검하는 개념 이미지' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><img src='js/data/images/additive_blend_fig1_criteria.png' width='1500' height='620' alt='제품의 법적 성격은 이름보다 실질로 판단한다는 점을 일반가공식품과 식품첨가물 혼합제제 두 상자로 비교한 도식' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 1. 제품 유형은 명칭이 아니라 제품의 실질과 제조 목적을 종합해 판단해야 한다.</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='assets/images/columns/minari/additive_blend_fig1_hero.jpg' width='1278' height='1231' alt='일반가공식품과 식품첨가물 혼합제제 사이에서 제품의 실질을 저울과 체크리스트로 점검하는 개념 이미지' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><img src='assets/images/columns/minari/additive_blend_fig1_criteria.png' width='1500' height='620' alt='제품의 법적 성격은 이름보다 실질로 판단한다는 점을 일반가공식품과 식품첨가물 혼합제제 두 상자로 비교한 도식' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 1. 제품 유형은 명칭이 아니라 제품의 실질과 제조 목적을 종합해 판단해야 한다.</figcaption></figure>",
       "<p class='callout'><strong>법령 업데이트</strong><br/>이 문서는 2026년 7월 13일 개정된 식품첨가물 고시 제2026-50호를 반영한 기준으로 작성했다. 본 칼럼의 내용은 일반적인 정보제공의 목적이며 유권해석을 의미하지는 않는다. 단지 참고사항일 뿐이다.</p>",
       "<h2>들어가며 | 이름표를 바꾸면 제품의 정체도 바뀔까?</h2>",
       "<p>식품 제조 현장에는 묘한 장면이 있다. 어떤 제품은 여러 식품첨가물을 섞어 만든 분말형태로 보이는데 ‘혼합제제’로 신고하고, 어떤 제품은 비슷한 조성같아 보이는데 ‘기타가공품’이라는 이름으로 시장에 나온다. 제조업체 입장에서는 품목신고, 인허가 등의 편의성?과 단순 원료를 배합하고 분말화했을 뿐이라고 설명할 수 있다. 그러나 관계당국이 보는 시각은 조금 다르다.</p>",
@@ -83,7 +83,7 @@ registerPosts("minari", [
       "<div class='table-wrap'><table><thead><tr><th>비교 항목</th><th>일반가공식품(예: 기타가공품)</th><th>식품첨가물 혼합제제</th></tr></thead><tbody><tr><td>법적 성격</td><td>식품</td><td>식품첨가물</td></tr><tr><td>주된 제조 목적</td><td>식품 자체의 제조·가공 또는 식품으로서의 공급</td><td>첨가물의 취급·사용을 용이하게 하고 기술적 기능을 발휘</td></tr><tr><td>주요 규정</td><td>식품위생법, 식품의 기준 및 규격(식품공전), 표시기준</td><td>식품위생법, 식품첨가물의 기준 및 규격(첨가물공전), 표시기준</td></tr><tr><td>원료 적합성</td><td>식품원료 사용 가능 여부 및 식품유형별 기준 검토</td><td>구성 첨가물의 등재·성분규격, 혼합제제 제조기준 검토</td></tr><tr><td>희석제·담체</td><td>제품의 식품적 정체성·배합 목적에 따라 판단</td><td>공전상 허용된 식품성분 희석제의 목적·기능 제한 검토</td></tr><tr><td>최종 사용</td><td>식품으로 섭취하거나 다른 식품의 원료가 될 수 있음</td><td>다른 식품 제조 중 첨가물 기능을 위해 사용</td></tr><tr><td>사용량 판단</td><td>식품유형별 기준 및 포함된 첨가물의 개별 사용기준</td><td>각 구성 첨가물의 최종식품 내 함량·사용조건을 각각 확인</td></tr><tr><td>제조 영업</td><td>통상 식품제조·가공업 등 해당 영업 범위</td><td>혼합제제 제조는 식품첨가물제조업 범위 검토</td></tr><tr><td>품목 관리</td><td>식품 품목제조보고 대상 여부·유형 확인</td><td>식품첨가물 품목제조보고 및 성분규격 확인</td></tr></tbody></table></div>",
       "<p class='callout'><strong>중요한 점은 일반가공식품에도 식품첨가물을 사용할 수 있다는 사실이다.</strong> 다만 그 첨가물은 해당 식품유형에서 허용된 품목이어야 하고, 사용량과 사용조건을 지켜야 한다. ‘식품’이라는 유형을 선택했다고 해서 첨가물 사용기준이 없어지는 것은 아니다.</p>",
       "<p>혼합제제 역시 무제한 사용권을 주는 제품이 아니다. 혼합제제에 들어 있는 각 첨가물의 사용기준이 최종 식품에서 충족되어야 한다. 혼합제제 자체의 투입량만 보고 적법성을 판단하면 핵심을 놓칠 수 있다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='js/data/images/additive_blend_fig2_flow.png' width='1500' height='660' alt='혼합제제 판정·관리의 흐름: 원료 확인, 혼합제제 제조기준, 최종 사용 식품 확인의 세 단계' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 2. 혼합제제의 적법성은 원료 → 제조기준 → 최종 사용식품의 세 단계로 점검한다.</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='assets/images/columns/minari/additive_blend_fig2_flow.png' width='1500' height='660' alt='혼합제제 판정·관리의 흐름: 원료 확인, 혼합제제 제조기준, 최종 사용 식품 확인의 세 단계' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 2. 혼합제제의 적법성은 원료 → 제조기준 → 최종 사용식품의 세 단계로 점검한다.</figcaption></figure>",
       "<h2>2. 혼합제제를 피하고 기타가공품으로 제조하는 우회 방법?</h2>",
       "<p>현장에서 생각할 수 있는 방식은 대체로 이렇다. 여러 첨가물과 덱스트린·전분 등 식품성분을 혼합한 뒤, 제품을 혼합제제가 아닌 기타가공품으로 신고한다. 또는 첨가물의 농도를 낮추고 식품원료의 비율을 높여 ‘식품 원료 프리믹스’처럼 판매한다. 이 접근이 언제나 불법이라고 단정할 수는 없다. 실제로 식품으로서의 정체성과 용도가 인정되는 제품이라면 식품 유형으로 제조·유통될 여지가 있기 때문이다.</p>",
       "<p>그러나 ‘기타가공품’이라는 유형을 선택하는 것만으로 혼합제제 제조기준의 적용을 피할 수 있다고 생각한다면 위험하다. 기타가공품은 식품공전상 식품유형이지, 첨가물 규제의 예외지대가 아니다.</p>",
@@ -96,7 +96,7 @@ registerPosts("minari", [
       "<p>혼합제제 규정은 식품첨가물을 2종 이상 혼합하거나, 1종 이상의 식품첨가물을 희석제와 혼합·희석한 것을 혼합제제로 정의하고 있고 그 희석제로 사용할 수 있는 물질도 별도로 정하고 있다. 또한 희석제로 사용가능한 기타 성분은 식품 또는 식품첨가물을 가한 것을 제외하는 조건이 붙어 있다.</p>",
       "<h2>3. 품목별 사용기준 위반 여부: 혼합제제는 사용량 계산을 숨겨주지 않는다</h2>",
       "<p>실무에서 가장 빈번하게 놓치는 부분은 최종 식품에 들어가는 첨가물의 실제 양이다. 혼합제제 1 kg을 넣었다고 해서 첨가물 1 kg을 넣은 것은 아니다. 혼합제제의 배합비에 따라 구성 첨가물별 투입량을 환산해야 한다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='js/data/images/additive_blend_fig3_conversion.png' width='1500' height='600' alt='완제품 100 kg에 혼합제제 1 kg을 투입했을 때 구성 첨가물별 실제 함량으로 환산하는 개념도. 첨가물 A 0.2 kg, 첨가물 B 0.1 kg(가상 예시)' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 3. 혼합제제 투입량에서 구성 첨가물별 실제 함량을 환산하는 개념도(수치는 가상 예시).</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='assets/images/columns/minari/additive_blend_fig3_conversion.png' width='1500' height='600' alt='완제품 100 kg에 혼합제제 1 kg을 투입했을 때 구성 첨가물별 실제 함량으로 환산하는 개념도. 첨가물 A 0.2 kg, 첨가물 B 0.1 kg(가상 예시)' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 3. 혼합제제 투입량에서 구성 첨가물별 실제 함량을 환산하는 개념도(수치는 가상 예시).</figcaption></figure>",
       "<p>가령 완제품 100 kg에 혼합제제 1 kg을 투입하고, 그 혼합제제에 첨가물 A가 20%, 첨가물 B가 10% 들어 있다면 최종 식품에는 A가 0.2 kg, B가 0.1 kg 들어간다. 각 첨가물의 사용기준은 이 환산량을 기준으로 검토해야 한다. 실제 법정 계산은 해당 고시의 기준 단위, 사용대상 식품, 사용조건, 잔존량 또는 이행량 기준 등에 맞추어야 한다.</p>",
       "<h3>3-1. 확인해야 할 항목</h3>",
       "<ul class='checklist'><li>해당 첨가물의 품목별 사용기준에서 사용대상 식품유형이 허용되어 있는가?</li><li>사용량 제한이 있는가? 있다면 최종 식품 기준인지, 원료 기준인지, 특정 성분 기준인지 확인했는가?</li><li>‘필요에 따라 적량 사용’, ‘사용량 제한 없음’과 같은 표현이 있더라도 일반사용기준 및 사용 목적 제한을 함께 확인했는가?</li><li>혼합제제 자체에 대한 품목별 기준과 그 안에 포함된 개별 첨가물의 사용기준을 모두 검토했는가?</li><li>여러 원료나 복합원료를 통해 동일 첨가물이 중복 유입되는 경우 총량을 합산했는가?</li><li>가공 중 분해·휘발·제거를 주장한다면 이를 뒷받침하는 공정·시험자료가 있는가?</li></ul>",
@@ -155,7 +155,7 @@ registerPosts("minari", [
       "<p>저당제품의 가치는 설탕 감소량만으로 결정되지 않는다. 어떤 성분으로 대체했고, 그 결과 열량·탄수화물·식이섬유·지방·관능 품질이 어떻게 달라졌는지 봐야 한다.</p>",
       "<div class='table-wrap'><table><thead><tr><th>대체 전략</th><th>기대 역할</th><th>확인할 변수</th></tr></thead><tbody><tr><td>고감미 감미료</td><td>소량으로 단맛 구현</td><td>종류, 사용량, 잔미, 전체 열량</td></tr><tr><td>당알코올</td><td>단맛과 일부 벌크 기능</td><td>열량 기여, 혈당 반응, 내약성</td></tr><tr><td>알룰로스</td><td>설탕과 유사한 단맛·기능 일부 대체</td><td>배합량, 수분, 갈변, 적용 기준</td></tr><tr><td>전분·말토덱스트린</td><td>부피와 조직감 보완</td><td>소화 가능한 탄수화물, 열량</td></tr><tr><td>식이섬유</td><td>벌크 보완 및 섬유 함량 증가</td><td>섬유 종류, 점도, 발효성, 내약성</td></tr><tr><td>지방</td><td>풍미와 질감 보완</td><td>총열량, 포화지방</td></tr><tr><td>복합 배합</td><td>단맛·물성·안정성 균형</td><td>영양성분, 원가, 저장 안정성</td></tr></tbody></table></div>",
       "<p>식이섬유를 적절히 활용해 당류를 줄이고 섬유 함량도 높였다면 실질적 개선이 될 수 있다. 반면 설탕을 줄인 뒤 열량이 비슷한 다른 탄수화물로 대부분 대체했다면 열량 감소 효과는 제한적일 수 있다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='js/data/images/low_sugar_infographic.png' target='_blank' rel='noopener' style='display:block'><img src='js/data/images/low_sugar_infographic.webp' data-f='js/data/images/low_sugar_infographic.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1536' alt='저당식품과 대체 감미 소재를 설명하는 편집형 인포그래픽' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>그림 1. 저당제품은 표시 문구 하나가 아니라 원료·배합·영양성분·섭취 맥락을 함께 평가해야 한다. (설명용 인포그래픽)</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='assets/images/columns/minari/low_sugar_infographic.png' target='_blank' rel='noopener' style='display:block'><img src='assets/images/columns/minari/low_sugar_infographic.webp' data-f='assets/images/columns/minari/low_sugar_infographic.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1536' alt='저당식품과 대체 감미 소재를 설명하는 편집형 인포그래픽' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>그림 1. 저당제품은 표시 문구 하나가 아니라 원료·배합·영양성분·섭취 맥락을 함께 평가해야 한다. (설명용 인포그래픽)</figcaption></figure>",
       "<p class='callout'><strong>공학적 기준</strong><br/>당류 감소는 공정·배합 지표다. 영양학적 개선은 완제품에서 별도로 확인해야 하는 결과 지표다.</p>",
       "<h2>5. 소비자는 무엇을 구매하는가? 건강 이미지의 힘</h2>",
       "<p>소비자는 제품의 제조공정이나 배합표 전체보다 포장 전면의 한두 단어를 먼저 접하는 경우가 많다. ‘제로’, ‘클린’, ‘내추럴’, ‘헬시’는 빠르게 의미를 전달하지만, 그 자체로 영양학적 우수성을 증명하지 않는다.</p>",
@@ -208,7 +208,7 @@ registerPosts("minari", [
       "<p>무첨가 제품이라도 당류·나트륨·포화지방이 많을 수 있다. 원재료 목록이 짧다는 이유만으로 영양적 품질이 높다고 판단하면 중요한 정보를 놓칠 수 있다.</p>",
       "<h3>⑥ 공정의 사실을 효능의 증거처럼 쓴다</h3>",
       "<p>‘발효’, ‘식물 유래’, ‘자연 추출’은 원료나 제조방법에 대한 설명일 수 있다. 그러나 흡수율 향상, 장 건강 개선, 면역력 증진 등 인체 효능은 별도의 적절한 근거가 필요한 주장이다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='js/data/images/clean_label_infographic.png' target='_blank' rel='noopener' style='display:block'><img src='js/data/images/clean_label_infographic.webp' data-f='js/data/images/clean_label_infographic.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1536' alt='클린라벨의 본래 취지와 소비자 선택 기준을 정리한 인포그래픽' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>그림 1. 클린라벨을 판단할 때는 마케팅 문구보다 실제 성분·영양정보·검증 근거를 함께 살펴야 한다. (이해를 돕기 위한 인포그래픽)</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='assets/images/columns/minari/clean_label_infographic.png' target='_blank' rel='noopener' style='display:block'><img src='assets/images/columns/minari/clean_label_infographic.webp' data-f='assets/images/columns/minari/clean_label_infographic.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1536' alt='클린라벨의 본래 취지와 소비자 선택 기준을 정리한 인포그래픽' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>그림 1. 클린라벨을 판단할 때는 마케팅 문구보다 실제 성분·영양정보·검증 근거를 함께 살펴야 한다. (이해를 돕기 위한 인포그래픽)</figcaption></figure>",
       "<h2>3. 생물공학자의 관점: 대체 기술 자체가 문제는 아니다</h2>",
       "<p>식품 제조에서 중요한 것은 원료 이름만이 아니다. 그 원료가 어떤 기능을 수행하는지, 어떤 공정을 거쳤는지, 최종 제품의 조성과 품질에 어떤 영향을 미치는지가 핵심이다.</p>",
       "<p>예를 들어 보존 기능을 가진 성분을 발효 유래 원료로 대체할 수 있다. 발효산물의 조성, 유기산 함량, pH, 수분활성 또는 미생물 억제 효과를 활용하는 방식이다. 이 과정은 식품공학의 발전을 보여주는 합리적인 기술적 선택일 수 있다.</p>",
@@ -262,7 +262,7 @@ registerPosts("minari", [
       "<p>pH는 용액의 산·염기 상태를, 전기전도도는 용액 속 이동성 이온의 영향을 주로 반영한다. 중화, 세척, 탈염 여부를 검토할 때 유용하지만, 희석배수·온도·완충성분·측정조건에 따라 값이 달라진다. pH 하나만으로 중화반응이 완결되었다거나 특정 산을 사용했다고 단정할 수는 없다.</p>",
       "<h3>입도와 밀도: 분말의 모양은 제조법을 암시할 수 있다</h3>",
       "<p>입도분포, 벌크밀도, 탭밀도, 입자 형태는 분쇄·분급·과립화·분무건조 등 분말화 공정의 차이를 탐색하는 단서다. 예를 들어 구형 또는 중공 입자가 관찰되면 분무건조를 검토할 수 있지만, 다른 공정에서도 유사한 구조가 나타날 수 있다. SEM 이미지 한 장만으로 제조법을 확정하는 것은 과도한 해석이다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='js/data/images/coa_fig1_workflow.svg' width='720' height='300' alt='시험성적서에서 제조공정 가설로 이어지는 분석 흐름. 성적서 데이터, 조성 및 구조 분석, 경쟁 가설, 확인시험, 결론의 다섯 단계 흐름도.' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 1. 시험성적서 역추론은 단일 수치의 해석이 아니라 가설 설정과 검증의 반복이다.</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='assets/images/columns/minari/coa_fig1_workflow.svg' width='720' height='300' alt='시험성적서에서 제조공정 가설로 이어지는 분석 흐름. 성적서 데이터, 조성 및 구조 분석, 경쟁 가설, 확인시험, 결론의 다섯 단계 흐름도.' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 1. 시험성적서 역추론은 단일 수치의 해석이 아니라 가설 설정과 검증의 반복이다.</figcaption></figure>",
       "<h2>2. 한 항목이 아니라 패턴을 읽어야 한다</h2>",
       "<p>기술적으로 더 의미 있는 정보는 시험항목 사이의 관계에서 나온다. 수분이 낮다는 사실보다 수분·건조감량·원소 함량·결정상이 함께 어떤 패턴을 보이는지가 더 많은 정보를 제공한다. 용해도가 높다는 결과도 입도, pH, 결정상, 시험시간을 통제하지 않으면 그 원인을 설명하기 어렵다.</p>",
       "<p>가령 미네랄 원료의 마그네슘 함량이 이론값보다 낮다고 하자. 곧바로 순도가 낮다고 결론 내릴 수는 없다. 수화물 형태가 다르거나 다른 염과 혼합되었거나, 수분·담체가 포함되었을 수 있다. 이때 ICP-OES로 원소 함량을 확인하고, 유기산 음이온 분석과 XRD, TGA/DSC를 조합하면 일부 대안 가설을 구별할 수 있다.</p>",
@@ -270,7 +270,7 @@ registerPosts("minari", [
       "<p class='callout'><strong>새로운 시각:</strong> 성적서에서 찾아야 할 것은 ‘숨겨진 공정의 정답’이 아니라, 경쟁 가설 중 어떤 설명이 관찰 결과를 가장 잘 설명하며 어떤 시험이 그 차이를 판별할 수 있는가이다.</p>",
       "<h2>3. 가상의 사례: 같은 함량, 다른 성능</h2>",
       "<p>두 미네랄 분말의 주성분 함량과 수분이 동일하지만, B 제품의 용해 시험 결과가 더 높고 D50 입도가 더 작다고 가정해 보자. 여기서 ‘B가 더 우수한 제조기술을 사용했다’고 바로 결론 내리는 것은 과학적이지 않다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='js/data/images/coa_fig2_particles.svg' width='720' height='310' alt='원료 A와 B의 가상 입자 비교. A는 비교적 큰 입자, B는 더 작은 입자로 표시했으며 그림은 개념 설명용이다.' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 2. 입도 차이는 성능 차이의 한 가지 설명일 수 있지만, 결정상·조성·분산성도 함께 검토해야 한다.</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='assets/images/columns/minari/coa_fig2_particles.svg' width='720' height='310' alt='원료 A와 B의 가상 입자 비교. A는 비교적 큰 입자, B는 더 작은 입자로 표시했으며 그림은 개념 설명용이다.' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 2. 입도 차이는 성능 차이의 한 가지 설명일 수 있지만, 결정상·조성·분산성도 함께 검토해야 한다.</figcaption></figure>",
       "<p>첫 번째 가설은 입도 차이로 인해 용출 속도가 달라졌다는 것이다. 두 번째는 결정상 또는 비정질 성분의 차이, 세 번째는 담체나 혼합염의 차이, 네 번째는 시험액에서의 분산성 차이다. 이들을 구별하려면 용해도와 용출 속도를 구분하고, 온도·pH·교반·농도·시험시간을 통일해야 한다. 가능한 경우 입도 분획을 맞춰 비교하고 XRD, TGA/DSC, 조성 분석을 순차적으로 실시한다.</p>",
       "<p>이 실험의 목적은 경쟁사의 제조법을 상상으로 맞히는 것이 아니다. 관찰된 성능 차이가 실제로 존재하는지, 그 차이를 어떤 물리화학적 특성이 설명하는지 확인하는 것이다. 그 결과는 자사 원료의 규격 설정과 제품 개발 방향을 결정하는 데 더 직접적으로 쓰일 수 있다.</p>",
       "<h2>4. 냉정하게 인정해야 할 한계</h2>",
@@ -279,7 +279,7 @@ registerPosts("minari", [
       "<p>또한 기술적 특성을 분석하는 일과 비공개 공정자료를 무단으로 취득하는 일은 다르다. 공개된 성적서와 적법하게 확보한 시료를 바탕으로 조성과 성능을 비교하는 것은 합리적인 기술 평가다. 반면 분석 결과만으로 경쟁사의 영업비밀을 알아냈다고 주장하는 것은 과학적으로도, 사업적으로도 위험하다.</p>",
       "<h2>5. 현장에서 쓰는 분석 순서</h2>",
       "<ol><li><strong>자료의 비교 가능성을 확인한다.</strong> 시험법, 단위, 시료 상태, 로트, 검출한계와 측정 불확실성을 확인한다.</li><li><strong>기초 특성을 재현한다.</strong> 수분, pH, 전도도, 입도, 밀도, 용해·용출 시험을 통일된 조건에서 실시한다.</li><li><strong>가설을 여러 개 세운다.</strong> 조성, 결정상, 수화 상태, 입자 구조, 정제 수준 등 가능한 원인을 나열한다.</li><li><strong>가설을 구별할 시험을 고른다.</strong> ICP-OES/ICP-MS, HPLC/IC, XRD, TGA/DSC, SEM, GC 등은 질문에 맞춰 선택한다.</li><li><strong>반복성과 대안 설명을 검토한다.</strong> 반복 측정과 가능하면 여러 로트를 비교해 분석오차와 제품 변동을 구분한다.</li><li><strong>결론의 강도를 증거에 맞춘다.</strong> ‘확인됨’, ‘강하게 지지됨’, ‘가능성이 있음’, ‘현재 자료로 판별 불가’를 구분한다.</li></ol>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='js/data/images/coa_fig3_conclusions.svg' width='720' height='230' alt='역추론 결과를 보고하는 네 가지 결론 유형. 확인된 사실, 지지되는 가설, 대안 가설, 추가 확인 필요를 네 개의 카드로 표시한다.' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 3. 결론을 네 범주로 나누면 과도한 해석을 줄이고 후속 실험의 우선순위를 정할 수 있다.</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><img src='assets/images/columns/minari/coa_fig3_conclusions.svg' width='720' height='230' alt='역추론 결과를 보고하는 네 가지 결론 유형. 확인된 사실, 지지되는 가설, 대안 가설, 추가 확인 필요를 네 개의 카드로 표시한다.' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'><figcaption>그림 3. 결론을 네 범주로 나누면 과도한 해석을 줄이고 후속 실험의 우선순위를 정할 수 있다.</figcaption></figure>",
       "<h2>맺으며: 숫자를 읽는 능력보다 중요한 것</h2>",
       "<p>시험성적서를 읽는 능력은 숫자의 의미를 외우는 데서 끝나지 않는다. 측정값이 어떤 물리·화학적 현상을 반영하는지, 그 현상을 설명할 수 있는 공정이 몇 가지인지, 어떤 실험이 그 설명들을 구별할 수 있는지 묻는 데서 시작한다.</p>",
       "<p>생물공학의 관점에서 원료는 단순한 분말이나 액체가 아니다. 원료는 반응, 분리, 건조, 결정화, 보관과 같은 여러 과정이 누적되어 만들어진 결과물이다. 시험성적서는 그 결과물의 일부를 숫자로 보여준다. 그 숫자를 제대로 읽으면 제품의 특성과 한계를 이해하고, 자사 기술을 개선할 실마리를 찾을 수 있다.</p>",
@@ -303,7 +303,7 @@ registerPosts("minari", [
       "<h2>2. 원가 경쟁은 제조비만으로 결정되지 않는다</h2>",
       "<p>진짜 계란의 원가에는 사료, 사육시설, 노동력, 질병 관리, 선별·포장, 파손과 폐기, 보관·운송 비용이 들어간다. 인공 계란은 원료 배합과 성형, 구조 재현, 품질 검증, 제품 안정성 확보에 비용이 필요하다. 두 제품을 같은 품질 기준과 생산량으로 비교한 검증된 원가 자료가 없다면 어느 쪽이 몇 퍼센트 싸다고 단정할 수 없다.</p>",
       "<p>반면 원산지나 등급을 속이는 행위는 기존 제품과 유통망을 그대로 이용할 수 있다. 이 경우 부당이익은 새로운 제품을 개발해 얻는 생산성보다, 속임수로 확보한 가격 차이에서 생길 수 있다. 식품 부정행위 연구에서도 공급망의 복잡성, 정보 비대칭, 불완전한 인증과 낮은 감시 가능성이 사기를 부추기는 요인으로 논의된다.</p>",
-      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='js/data/images/china-food-safety.png' target='_blank' rel='noopener' style='display:block'><img src='js/data/images/china-food-safety.webp' data-f='js/data/images/china-food-safety.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1536' alt='배추 식품 안전 검사와 실험실 분석을 주제로 한 편집 이미지' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>식품 안전은 현장 관리와 분석 검증, 공급망 추적이 함께 작동해야 한다. 이미지는 주제 설명을 위한 편집 이미지다.</figcaption></figure>",
+      "<figure style='margin:1.6em 0;padding:0;width:100%;max-width:100%'><a href='assets/images/columns/minari/china-food-safety.png' target='_blank' rel='noopener' style='display:block'><img src='assets/images/columns/minari/china-food-safety.webp' data-f='assets/images/columns/minari/china-food-safety.png' onerror='this.onerror=null;this.src=this.dataset.f' width='1024' height='1536' alt='배추 식품 안전 검사와 실험실 분석을 주제로 한 편집 이미지' loading='lazy' decoding='async' style='display:block;width:100%;max-width:100%;height:auto;margin:0 auto .6em;border-radius:6px'></a><figcaption>식품 안전은 현장 관리와 분석 검증, 공급망 추적이 함께 작동해야 한다. 이미지는 주제 설명을 위한 편집 이미지다.</figcaption></figure>",
       "<h2>3. 포름알데히드는 휘발하니 유통 중 사라질까</h2>",
       "<p>포름알데히드는 휘발성이 있는 물질이다. 그러나 휘발성이 있다는 사실만으로 배추에 묻은 포름알데히드가 유통 과정에서 전부 사라진다고 결론 내릴 수는 없다. 잔류량은 초기 농도, 접촉 시간, 온도, 수분, 표면적, 세척 여부, 식물 조직으로의 이동, 식품 성분과의 반응에 따라 달라진다.</p>",
       "<p>단순한 감소 모델을 쓸 수는 있지만, 실제 배추에서는 휘발·확산·세척·화학 반응이 동시에 일어날 수 있다. 초기 처리 조건과 시간별 측정값 없이 유통 후 잔류량을 특정 수치로 제시하는 것은 과학적 계산이 아니라 추측이다. 자유 상태의 농도가 줄었다고 모든 잔류 성분이 없어졌다는 뜻도 아니다.</p>",
@@ -351,6 +351,62 @@ registerPosts("minari", [
       "효능은 균주와 기질의 조합에 따라 달라 인체적용시험으로 확인해야 함.",
       "'발효'라는 표현만으로 품질이 보장되지 않으므로 균주 정보와 지표 성분 관리를 확인해야 함.",
       ed("사례 원료·시험 결과")
+    ]
+  },
+  {
+    title: "식물성 단백질, 가공을 피할 수 있을까",
+    date: "2026-11-12",
+    min: 2,
+    summary: "초가공식품은 피하고 싶고 식물성 단백질은 먹고 싶은 마음 사이에서.",
+    body: [
+      "식물성 식품은 건강하고 지속가능한 선택으로 주목받습니다. 그런데 동물성 식품과 영양이 같아지려면 가공과 영양 강화가 필요한 경우가 많습니다. 우유 대신 마시는 식물성 음료의 칼슘이 대표적입니다.",
+      "**가공이 곧 나쁨은 아닙니다.** 단백질은 대부분 어떤 형태로든 가공해서 먹습니다. 성분표가 길다는 이유만으로 거르면 필요한 영양까지 놓칠 수 있습니다.",
+      "대안 하나는 익숙한 식품에 식물성 원료를 일부 섞는 **하이브리드 제품**입니다. 식습관을 크게 바꾸지 않고 조금씩 건강해지는 방식입니다.",
+      "결국 볼 것은 가공 횟수보다 무엇을 채우고 무엇이 빠졌는가입니다.",
+      "참고: Fi Global Insights, 식물성 단백질 섭취 전략 인터뷰 (2026-11-11)",
+      ed("첨부 자료를 바탕으로 작성한 초안입니다. 발행 전 원문 대조와 본인 의견 보완")
+    ]
+  },
+  {
+    title: "팩틴, 잼 만드는 재료에서 기능성 섬유로",
+    date: "2026-11-12",
+    min: 2,
+    summary: "하루 10g의 펙틴이 허약한 노인의 다리 기능과 기분에 준 변화.",
+    body: [
+      "펙틴은 과일 껍질 등에서 얻는 식이섬유로, 잼과 젤리를 굳히는 재료로 익숙합니다.",
+      "영국 노팅엄대 연구에서는 노쇠 또는 노쇠 전 단계인 65세 이상 29명이 4주 동안 저메톡실 감귤 펙틴 10g이 든 음료 또는 펙틴을 뺀 음료를 마셨습니다. 펙틴을 먹은 쪽은 앉았다 일어서기 결과가 나아지고 불안·우울 점수가 낮아졌습니다. 장내 미생물 구성에도 변화가 관찰됐습니다.",
+      "흥미롭지만 **29명, 4주**의 작은 연구입니다. 더 큰 임상시험에서 확인되기 전에는 효능으로 단정하기 어렵습니다.",
+      "값싸고 오래 써 온 원료에서 새 쓰임을 찾는 일, 발효와 소재 연구가 늘 하는 일이기도 합니다.",
+      "참고: Fi Global Insights, Pectin as a functional fibre (2026-10-29); GeroScience 게재 연구",
+      ed("첨부 자료를 바탕으로 작성한 초안입니다. 발행 전 원문 대조와 본인 의견 보완")
+    ]
+  },
+  {
+    title: "버리던 생선 부산물, 다시 식탁으로",
+    date: "2026-12-27",
+    min: 2,
+    summary: "머리와 뼈는 폐기물일까, 아직 못 쓴 영양 자원일까.",
+    body: [
+      "생선은 살코기만 먹고 머리, 지느러미, 뼈는 남기기 쉽습니다. 이 부산물은 사료나 바이오에너지로 쓰이지만, 사람이 먹을 수 있는 부분이라면 아까운 일입니다.",
+      "세계경제포럼 2024년 백서에 따르면 2021년 식용 수산물의 **14.8%**가 버려졌고, 손실이 가장 많은 단계는 가공이었습니다.",
+      "핀란드의 Hailia는 이런 부산물을 식품으로 만듭니다. 회사 측 분석으로는 연어 필레 제품보다 칼슘, 철, 아연, 콜라겐이 훨씬 많다고 합니다.",
+      "업사이클링의 숙제는 분명합니다. 신선도와 안전성 관리, 그리고 소비자가 맛있게 먹을 만한 제품입니다.",
+      "참고: Fi Global Insights, From sidestream to supermarket (2026-01-14)",
+      ed("첨부 자료를 바탕으로 작성한 초안입니다. 발행 전 원문 대조와 본인 의견 보완")
+    ]
+  },
+  {
+    title: "미생물로 만드는 계란 흰자",
+    date: "2026-12-27",
+    min: 2,
+    summary: "효모와 미세조류의 단백질이 달걀흰자의 일을 대신할 수 있을까.",
+    body: [
+      "달걀흰자는 거품을 내고, 재료를 붙잡고, 기름과 물을 섞어 줍니다. 그래서 대체하기가 까다롭습니다.",
+      "네덜란드의 FUMI Ingredients는 효모나 미세조류 같은 **단세포 단백질**에서 단백질 성분을 분리해 흰자와 비슷한 특성을 내는 기술을 소개했습니다.",
+      "빵과 육류 대체식품에서 유화제, 결합제, 기포제로 쓰는 것이 목표입니다. 다만 실제 제품에서는 맛, 원가, 알레르기와 안전성 검토가 따라와야 합니다.",
+      "미생물을 먹거리 공장으로 쓰는 이야기는 발효를 하는 사람에게 남의 일이 아닙니다.",
+      "참고: Fi Global Insights, Egg-white replacer from single cell proteins 웨비나 소개 (2020-12-01 진행)",
+      ed("첨부 자료를 바탕으로 작성한 초안입니다. 발행 전 원문 대조와 본인 의견 보완")
     ]
   }
 ]);
