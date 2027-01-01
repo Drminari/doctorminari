@@ -25,9 +25,10 @@
 <header class="nav"><nav class="pill" aria-label="주요 메뉴">
   <img src="assets/images/logo.jpg" alt="닥터미나리 로고">
   <!-- 메뉴를 추가/삭제하려면 아래 <a> 한 줄을 복사/삭제하세요. href는 각 섹션의 id와 맞춥니다. -->
-  <a href="#columns">칼럼</a><a href="#shop">천인샵</a><a href="#about">소개</a><a href="#contact" class="go">문의</a>
+  <a href="#columns">칼럼</a><a href="shop.html">천인샵</a><a href="#about">소개</a><a href="#contact" class="go">문의</a>
   <button id="theme" aria-label="화면 모드 전환">◐</button>
-</nav><div class="dday" role="timer" aria-label="디데이 카운터"><small>Memento mori</small><b id="dnum">D-9999</b></div></header>
+</nav><div class="side"><div class="dday" role="timer" aria-label="디데이 카운터"><small>Memento mori</small><b id="dnum">D-9999</b></div>
+<div class="visit" aria-label="방문자 수">오늘 <b id="vToday">-</b> · 누적 <b id="vTotal">-</b></div></div></header>
 
 <main>
 
@@ -69,13 +70,14 @@
   <p><b>이제 딱 천 명의 미나리들, 그들과 함께 한다.</b></p>
   <div class="trio"><span>안심구매</span><span>적정가격</span><span>좋은제품</span></div>
   <a class="btn" id="notify" href="#">천인 모집 · 오픈 알림 신청</a>
+  <a class="btn" href="shop.html">프로젝트 기획안 보기</a>
  </div>
- <img class="slogo" src="assets/images/store-logo.jpg" alt="1000 STORE 천인스토어 로고">
+ <a href="shop.html"><img class="slogo" src="assets/images/store-logo.jpg" alt="1000 STORE 천인스토어 로고"></a>
 </div></div></section>
 
 <!-- ========== SECTION: 소개 (about.css) ========== -->
 <section id="about"><div class="w about">
-  <img src="assets/images/about-bottle.jpg" alt="닥터미나리 로고와 미나리 에센스 병">
+  <img src="assets/images/about-minari.jpg" alt="서재에 앉은 닥터미나리 (AI 생성 이미지)">
   <div>
     <h2>소개</h2>
     <p class="sub">생물공학 박사. 발효, 식물 유래 성분, 기능성 원료를 연구합니다. 
@@ -132,6 +134,7 @@
 <script src="js/sections/shop.js"></script>
 <script src="js/sections/contact.js"></script>
 <script src="js/sections/footer.js"></script>
+<script src="js/sections/visit.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

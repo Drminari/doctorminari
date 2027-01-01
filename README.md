@@ -91,3 +91,9 @@ dr-minari/
 - 칼럼 데이터를 카테고리별 파일로 분리하고, 필드명을 읽기 쉽게 변경 (`t→title`, `d→date` 등), 번호(id)는 자동 부여
 - 이메일 주소를 `config.js` 한 곳으로 통일 (기존에는 4곳에 중복)
 - 인라인 스타일 일부를 CSS로 이동, 쓰이지 않던 스타일(`.ring`, `.steps`, `.cmt`)과 필드(`l`) 삭제
+
+## v1.1 변경
+- 링크 페이지: play.html, book.html, minari.html, shop.html (직접 수정 가능)
+- 칼럼 이미지: assets/images/columns/{minari,book}/
+- 방문자 카운터: js/sections/visit.js, 이름은 js/config.js
+- dist 단일 파일 버전은 제외. 전체 폴더를 올려 주세요.

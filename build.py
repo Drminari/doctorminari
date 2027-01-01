@@ -50,6 +50,4 @@ if __name__ == "__main__":
     banner = "<!-- 자동 생성 파일입니다. 직접 수정하지 말고 sections/, css/, js/ 를 수정한 뒤 `python build.py` 를 실행하세요. -->\n"
     out = page.replace("<!DOCTYPE html>\n", "<!DOCTYPE html>\n" + banner, 1)
     (ROOT / "index.html").write_text(out, encoding="utf-8")
-    (ROOT / "dist").mkdir(exist_ok=True)
-    (ROOT / "dist" / "dr-minari-single.html").write_text(to_single(out), encoding="utf-8")
-    print("완료: index.html, dist/dr-minari-single.html")
+    print("완료: index.html")
