@@ -97,3 +97,7 @@ dr-minari/
 - 칼럼 이미지: assets/images/columns/{minari,book}/
 - 방문자 카운터: js/sections/visit.js, 이름은 js/config.js
 - dist 단일 파일 버전은 제외. 전체 폴더를 올려 주세요.
+
+## v1.2
+- 책 표지: assets/images/columns/book/ (01~19, 같은 이름으로 덮어쓰면 교체). 연결은 posts-book.js 의 image 항목
+- 칼럼 이전·목록·다음 버튼: js/column-page.js
