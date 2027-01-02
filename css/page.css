@@ -9,3 +9,11 @@
 .doc{background:var(--card);border-radius:16px;padding:24px 20px}
 .doc table{display:block;overflow-x:auto;border-collapse:collapse;font-size:.9rem;margin:0 0 1em}
 .doc td,.doc th{border:1px solid var(--line);padding:6px 10px;vertical-align:top;text-align:left;min-width:80px}
+.page{padding-bottom:110px}
+.cover{display:block;width:220px;margin:0 auto 1.2em;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.item{display:flow-root}
+.thumb{float:left;width:64px;margin-right:14px;border-radius:4px}
+.pager{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;gap:6px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.pager a,.pager span{padding:8px 14px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:.85rem;white-space:nowrap}
+.page .pager a{color:var(--bg)}
+.pager span{opacity:.3}
